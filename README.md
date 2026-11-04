@@ -11,6 +11,21 @@ patches; improved image quality has not been demonstrated.
 
 ## Installation
 
+### Comfy Registry
+
+Find **CyberKrea Enhancer Advanced** by **cyberdelia** in ComfyUI-Manager,
+or install with Comfy CLI:
+
+```bash
+comfy node install comfyui-cyberkrea-enhancer
+```
+
+See the [Comfy Registry page](https://registry.comfy.org/publishers/cyberdelia/nodes/comfyui-cyberkrea-enhancer).
+New releases may take time to become installable while Registry checks are pending.
+Restart ComfyUI after installation.
+
+### Git or ZIP
+
 Clone the repository into your ComfyUI custom nodes folder:
 
 ```bash
