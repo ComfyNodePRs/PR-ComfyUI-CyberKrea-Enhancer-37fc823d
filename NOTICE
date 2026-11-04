@@ -1,0 +1,29 @@
+CyberKrea Enhancer Advanced 1.0.0
+
+Derived from the user-supplied ComfyUI-Krea2T-Enhancer archive, whose
+pyproject.toml identifies version 1.4.3, by capitan01R.
+Original copyright: Copyright (c) 2026 capitan01R.
+The original MIT license is included in LICENSE.
+
+Archive SHA-256:
+21d5b2976421e6d3650562ed39d4b48c8dad6b93de9cbe4a8250ed3cc5d800e2
+
+The text-fusion enhancement algorithm and numeric profile are adapted from
+the archive's __init__.py. The Advanced node interface and post-txtmlp scaling
+are derived from advanced.py. Registration and temporary patch management
+have been rewritten for this standalone module. The tests/fixtures directory
+contains an MIT-licensed reference excerpt for numerical regression tests;
+that excerpt is not imported by the runtime node.
+
+The original repository URL recorded in the archive is
+https://github.com/capitan01R/ComfyUI-Krea2T-Enhancer
+It is provenance information, not this module's distribution or support URL.
+No original publisher identity or registry claim is reused.
+
+ComfyUI interfaces were inspected on 2026-11-04:
+https://github.com/Comfy-Org/ComfyUI/blob/master/comfy/ldm/krea2/model.py
+https://github.com/Comfy-Org/ComfyUI/blob/master/comfy/patcher_extension.py
+https://github.com/Comfy-Org/ComfyUI/blob/master/comfy/model_patcher.py
+
+Only the standalone enhancer is included. No other nodes, compiled Python
+cache files, models, credentials or workflows from the archive are included.
