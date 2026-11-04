@@ -136,7 +136,7 @@ modules safe. Use normal sequential ComfyUI execution.
 
 ## Running the tests
 
-From this module's folder, using ComfyUI's Python environment:
+From a source checkout of this repository, using ComfyUI's Python environment:
 
 ```bash
 python -m unittest discover -s tests -v
@@ -150,6 +150,7 @@ CYBERKREA_PATCHER_EXTENSION=/path/to/ComfyUI/comfy/patcher_extension.py python -
 ```
 
 The second option is also a component test, not a complete ComfyUI session.
+Development tests and GitHub workflow files are excluded from Registry packages.
 
 ## Attribution and license
 

@@ -4,6 +4,7 @@ version = "1.0.0"
 description = "Standalone CyberKrea Enhancer Advanced node for ComfyUI Krea2 models"
 requires-python = ">=3.10"
 license = {file = "LICENSE"}
+dependencies = []
 
 [project.urls]
 Repository = "https://github.com/cyberdeliaAI/ComfyUI-CyberKrea-Enhancer"
@@ -11,4 +12,5 @@ Documentation = "https://github.com/cyberdeliaAI/ComfyUI-CyberKrea-Enhancer#read
 "Bug Tracker" = "https://github.com/cyberdeliaAI/ComfyUI-CyberKrea-Enhancer/issues"
 
 [tool.comfy]
+PublisherId = "cyberdelia"
 DisplayName = "CyberKrea Enhancer Advanced"
